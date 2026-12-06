@@ -1,3 +1,8 @@
+<img width="1366" height="768" alt="doc   Ans" src="https://github.com/user-attachments/assets/4332cc03-3a9c-4fed-ba6c-b1d45ced0f65" />
+
+
+
+
 # Python OpenAI Doc Q&A Assistant
 
 A lightweight Retrieval-Augmented Generation (RAG) web application built with **Python**, **FastAPI**, **JavaScript**, **NumPy**, and the **OpenAI API**. Upload a document (`.pdf`, `.docx`, `.txt`, or `.md`), ask natural-language questions, and receive a concise, one-sentence answer grounded strictly in the document's contents.
