@@ -1,4 +1,5 @@
-<img width="1366" height="768" alt="doc   Ans" src="https://github.com/user-attachments/assets/4332cc03-3a9c-4fed-ba6c-b1d45ced0f65" />
+ <img width="1366" height="636" alt="doc   Ans" src="https://github.com/user-attachments/assets/f4cdcfbf-dd2c-4758-a81b-88e381a7e6e0" />
+
 
 
 
