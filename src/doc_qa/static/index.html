@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Doc Q&amp;A Assistant</title>
+  <link rel="stylesheet" href="/static/styles.css?v=2" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div>
+        <h1>Doc Q&amp;A Assistant</h1>
+        <p class="subtitle">Upload a PDF, Word (.docx), or text document and get instant, direct answers.</p>
+      </div>
+      <div class="header-actions">
+        <div id="key-status" class="badge badge-neutral">Checking API key…</div>
+        <button id="toggle-key-btn" type="button" class="btn-secondary">API Key</button>
+      </div>
+    </header>
+
+    <section id="api-key-panel" class="card hidden">
+      <div class="field-row">
+        <label for="api-key-input">Optional OpenAI API Key <span class="muted">(leave blank for Local Offline Mode, or paste sk-... to use OpenAI)</span></label>
+        <input
+          id="api-key-input"
+          type="password"
+          placeholder="Optional: sk-... (leave empty for offline mode)"
+          autocomplete="off"
+        />
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>1. Upload Document</h2>
+      <div id="drop-zone" class="drop-zone" tabindex="0" role="button" aria-label="Upload document">
+        <input id="file-input" type="file" accept=".pdf,.docx,.txt,.md" hidden />
+        <p class="drop-title">Drop a file here or <span class="link-text">browse</span></p>
+        <p class="drop-hint">Supports PDF, DOCX, TXT, and MD</p>
+      </div>
+      <div id="upload-status" class="status-box hidden"></div>
+    </section>
+
+    <section class="card">
+      <h2>2. Ask a Question</h2>
+      <form id="ask-form" class="ask-form">
+        <input
+          id="question-input"
+          type="text"
+          placeholder="Upload a document first, then ask a question…"
+          disabled
+          required
+        />
+        <button id="ask-button" type="submit" disabled>Ask</button>
+      </form>
+
+      <div id="answer-panel" class="answer-panel hidden">
+        <div class="answer-header">
+          <span class="answer-label">Answer</span>
+          <span id="answer-latency" class="latency"></span>
+        </div>
+        <p id="answer-text" class="answer-text"></p>
+
+        <details id="context-details" class="context-details hidden">
+          <summary>View retrieved excerpts</summary>
+          <ul id="context-list" class="context-list"></ul>
+        </details>
+      </div>
+
+      <div id="ask-error" class="error-box hidden"></div>
+    </section>
+  </main>
+
+  <script src="/static/app.js?v=2"></script>
+</body>
+</html>
